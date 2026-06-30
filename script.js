@@ -557,6 +557,17 @@ const places = [
     lng: 135.1592300573,
     source: "https://www.kaikatsu.jp/shop/detail/20558.html",
     note: "ネットカフェ・漫画喫茶"
+  },
+  {
+    id: "mine-time-itayado",
+    name: "MINE TIME板宿駅前店",
+    type: "netcafe",
+    area: "須磨区 / 板宿",
+    address: "神戸市須磨区平田町2-2-6 板宿ビル5F",
+    lat: 34.660179,
+    lng: 135.134491,
+    source: "https://www.xn--pckhtyr3f0e1k.jp/kameiten/28_itayado/",
+    note: "板宿駅徒歩1分のインターネットカフェ・漫画喫茶"
   }
 ];
 

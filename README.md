@@ -26,8 +26,9 @@
 - BIZcomfort兵庫エリア: https://bizcomfort.jp/hyogo/
 - plug078アクセス: https://plug078.com/access/
 - 快活CLUB店舗ページ: https://www.kaikatsu.jp/shop/
+- MINE TIME板宿駅前店: https://www.xn--pckhtyr3f0e1k.jp/kameiten/28_itayado/
 
-コワーキングスペースの緯度経度は、兵庫県公式リストの住所を国土地理院の住所検索で座標化しました。ネットカフェの緯度経度は、公式サイト内のGoogle Map埋め込み地図を参考にしました。地図上の位置は実用上の目安として扱ってください。
+コワーキングスペースの緯度経度は、兵庫県公式リストの住所を国土地理院の住所検索で座標化しました。ネットカフェの緯度経度は、公式サイト内のGoogle Map埋め込み地図や国土地理院の住所検索を参考にしました。地図上の位置は実用上の目安として扱ってください。
 
 ## AI利用について
 
