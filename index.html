@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>神戸ワーク・ネットカフェマップ</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="map-pane" aria-label="神戸市内のコワーキングスペースとネットカフェの地図">
+      <div id="map"></div>
+      <div class="map-credit">地図: OpenStreetMap / データ: 兵庫県公式リスト・各施設公式情報</div>
+    </section>
+
+    <aside class="side-pane" aria-label="施設一覧と操作">
+      <header class="app-header">
+        <p class="eyebrow">Kobe real data map</p>
+        <h1>神戸ワーク・ネットカフェマップ</h1>
+        <p class="lead">神戸市内の実在するコワーキングスペースとネットカフェだけを表示します。</p>
+      </header>
+
+      <section class="control-block" aria-label="表示切り替え">
+        <div class="segmented" role="tablist" aria-label="施設の種類で絞り込む">
+          <button class="segment is-active" data-filter="all" role="tab" aria-selected="true">全て</button>
+          <button class="segment" data-filter="coworking" role="tab" aria-selected="false">コワーキング</button>
+          <button class="segment" data-filter="netcafe" role="tab" aria-selected="false">ネットカフェ</button>
+        </div>
+        <label class="search-box">
+          <span>検索</span>
+          <input id="searchInput" type="search" placeholder="駅名・区名・施設名">
+        </label>
+      </section>
+
+      <section class="stats-grid" aria-label="件数">
+        <div>
+          <span id="totalCount">0</span>
+          <p>表示中</p>
+        </div>
+        <div>
+          <span id="coworkingCount">0</span>
+          <p>コワーキング</p>
+        </div>
+        <div>
+          <span id="netcafeCount">0</span>
+          <p>ネットカフェ</p>
+        </div>
+      </section>
+
+      <section class="notice">
+        <h2>この作品でできること</h2>
+        <p>勉強、オンライン面談、調べものなどに使える場所を、種類とエリアで探せます。施設カードから出典ページを開けます。</p>
+      </section>
+
+      <section class="list-header">
+        <h2>施設一覧</h2>
+        <button id="resetView" type="button">地図を戻す</button>
+      </section>
+      <div id="placeList" class="place-list" aria-live="polite"></div>
+
+      <section class="source-note">
+        <h2>データについて</h2>
+        <p>コワーキングは兵庫県公式リスト、ネットカフェは各施設公式情報を確認しました。緯度経度は住所検索や公式地図情報を使っています。</p>
+      </section>
+    </aside>
+  </main>
+
+  <template id="placeCardTemplate">
+    <article class="place-card">
+      <button class="place-main" type="button">
+        <span class="type-pill"></span>
+        <strong class="place-name"></strong>
+        <span class="place-address"></span>
+      </button>
+      <div class="place-meta">
+        <span class="place-area"></span>
+        <a class="place-source" target="_blank" rel="noreferrer">出典</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="./script.js"></script>
+</body>
+</html>
